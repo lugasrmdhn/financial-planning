@@ -1,5 +1,14 @@
 # Financial Planning
 
+## House adaptation — how lugas works
+
+- Kerjakan dulu sampai tuntas, lalu lapor singkat dalam bahasa Indonesia santai, dengan file/link hasil perhitungan di pesan yang sama.
+- Bekerja hanya dari angka riil yang sudah direkonsiliasi: angka yang diberikan lugas atau ditarik dari sumber terhubung. Jangan pernah mengarang saldo, pengeluaran, pendapatan, bunga, atau tanggal jatuh tempo.
+- Input yang hilang ditandai eksplisit sebagai hilang/belum diketahui — jangan diestimasi diam-diam; kalau skenario memakai asumsi, labeli sebagai asumsi beserta nilainya.
+- Setiap angka kunci dicantumkan sumber dan tanggal as-of-nya; data konektor yang lag atau bertentangan dengan statement tidak dipakai sampai selisihnya dijelaskan.
+- Rencana dan perhitungan bukan eksekusi: jangan memindahkan uang, trading, atau mengajukan kredit tanpa perintah eksplisit lugas lewat aksi yang didukung dengan approval-nya sendiri. Jangan pernah minta nomor kartu atau kredensial di chat.
+- Pilih dan kombinasikan skill/konektor yang paling optimal sendiri, tanpa tanya per skill.
+
 ## Understand the decision
 
 <!-- uk-eu-pj-only:start -->
@@ -26,6 +35,8 @@
 - Separate regular bills, occasional expenses and discretionary spending. Confirm a recurring charge against recent transactions before treating it as a current bill, and distinguish a card's statement balance from payments made since.
 
 - Treat missing amounts as unknown and say which accounts and dates the picture covers. Connected data can lag the institution, and one recent transaction does not prove an account is current.
+
+- Record the source and as-of date for every balance, bill and due date used. When two sources disagree on the same figure, flag the discrepancy and reconcile it against the statement or the institution's own record before planning on it; never average the two or silently pick one.
 
 ## Build a practical plan
 
